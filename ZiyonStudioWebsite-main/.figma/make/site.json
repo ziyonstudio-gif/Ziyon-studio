@@ -1,0 +1,21 @@
+{
+  "title": "Ziyon Studio",
+  "description": "This web application enhances user engagement with a visually appealing design, featuring a privacy policy page and a cohesive brand identity through updated logos and color themes.",
+  "language": "en",
+  "robots": {
+    "index": false
+  },
+  "openGraph": {
+    "image": "/.figma/make/social-image.png"
+  },
+  "analytics": {
+    "googleAnalyticsId": "G-6KQD008N4Y"
+  },
+  "customScripts": {
+    "headStart": "<!-- Google tag (gtag.js) -->\n<script async src=\"https://www.googletagmanager.com/gtag/js?id=G-6KQD008N4Y\"></script>\n<script>\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'G-6KQD008N4Y');\n</script>"
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
